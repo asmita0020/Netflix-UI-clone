@@ -1,5 +1,5 @@
 
-// 1. FAQ accordion
+
 
 const faqBoxes = document.querySelectorAll(".faqbox");
 
@@ -16,18 +16,17 @@ faqBoxes.forEach((box, index) => {
     box.addEventListener("click", () => {
         let answer = box.querySelector(".faq-answer");
 
-        // Close an already-open answer
         if (answer) {
             answer.remove();
             return;
         }
 
-        // Close other open answers
+   
         document.querySelectorAll(".faq-answer").forEach(item => {
             item.remove();
         });
 
-        // Create and display the selected answer
+      
         answer = document.createElement("p");
         answer.className = "faq-answer";
         answer.textContent = faqAnswers[index];
@@ -42,7 +41,7 @@ faqBoxes.forEach((box, index) => {
 });
 
 
-// 2. Email validation for Get Started
+
 
 const emailInput = document.querySelector(".hero-buttons input");
 const getStartedButton = document.querySelector(".btn-red");
@@ -64,7 +63,7 @@ getStartedButton.addEventListener("click", () => {
 });
 
 
-// 3. Sign In button
+
 
 const signInButton = document.querySelector(".btn-red-sm");
 
@@ -73,6 +72,6 @@ signInButton.addEventListener("click", () => {
 });
 
 
-// 4. Update page title in browser console
+
 
 console.log("Netflix UI Clone loaded successfully!");
